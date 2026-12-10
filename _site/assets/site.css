@@ -344,6 +344,8 @@ a.rev-sc:hover{transform:translateY(-2px);border-color:var(--card-line-hi)}
 .rev-who span{font-size:.78rem;color:var(--muted)}
 .rev-stars{display:flex;gap:2px}
 .rev-stars svg{width:17px;height:17px;color:var(--gold)}
+.rev-sample{align-self:flex-start;font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:var(--brand);color:var(--on-brand);padding:4px 10px;border-radius:99px}
+.rev-av svg{color:var(--ink)}
 .rev-card p{color:var(--on-paper-2);font-size:.93rem;line-height:1.62}
 .rev-foot{font-size:.74rem;color:var(--muted);border-top:1px solid var(--line);padding-top:11px}
 .rev-ctrls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:26px}

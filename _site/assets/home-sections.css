@@ -192,3 +192,8 @@
 .aw-schemes.aw-photo .h-sec{color:#fff}
 .aw-schemes.aw-photo .lead{color:var(--on-ink-2,rgba(255,255,255,.82))}
 .aw-schemes.aw-photo .aw-row{border-color:transparent;box-shadow:0 22px 50px -30px rgba(0,0,0,.6)}
+.reviews-page .rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.reviews-page .rev-cell{padding:0;display:flex}
+.reviews-page .rev-card .rev-body p{display:block;-webkit-line-clamp:unset}
+@media(max-width:1024px){.reviews-page .rev-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.reviews-page .rev-grid{grid-template-columns:1fr}}
