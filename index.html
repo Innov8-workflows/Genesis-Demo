@@ -862,22 +862,6 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   </div>
 </section>
 
-<section class="reviews pad" id="reviews">
-  <div class="wrap center">
-    <span class="eyebrow">Reviews</span>
-    <h2 class="h-sec">What Our Clients Say</h2>
-    <p class="lead">Sample reviews, to show how this section will look. Our clients' own words will replace them.</p>
-      </div>
-  <div class="wrap">
-    <div class="rev-view" id="revView"><div class="rev-track" id="revTrack"></div></div>
-    <div class="rev-ctrls">
-      <button class="rev-arrow" id="revPrev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
-      <div class="rev-dots" id="revDots"></div>
-      <button class="rev-arrow" id="revNext" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
-    </div>
-  </div>
-</section>
-
 <style>
 .acc{position:relative;overflow:hidden;isolation:isolate}
 .acc-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
@@ -1396,7 +1380,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   });
 
   (function(){
-    var reviews = [{"src":"s","sample":true,"h":"Main Contractor","w":"Groundworks and drainage package","t":"Genesis took on the groundworks package on a live industrial site. They worked around our programme and the site rules, kept the paperwork in order and handed the area back on the date we agreed."},{"src":"s","sample":true,"h":"Facilities Manager","w":"Commercial site works","t":"We needed kerbs, paving and access works done without shutting the site. The team worked in phases, kept the access routes open and gave us a clear update at the end of every week."},{"src":"s","sample":true,"h":"Developer","w":"New build housing","t":"On our new build scheme Genesis handled the brickwork and the superstructure. Their in-house quantity surveyor kept the valuations clear and the programme was reported honestly throughout."},{"src":"s","sample":true,"h":"Project Manager","w":"Design and build","t":"Having the architects and the quantity surveyor in the same team as the site crew saved us weeks of back and forth. Design changes were turned around quickly and the build stayed on programme."},{"src":"s","sample":true,"h":"Procurement Lead","w":"Approved contractor list","t":"SMAS Worksafe and SSIP made Genesis straightforward to bring onto our approved list. The RAMS came in on time and the site team followed them to the letter."},{"src":"s","sample":true,"h":"Site Manager","w":"Fit out and refurbishment","t":"A team of sixteen that turns up with the right labour and the right plant. Snagging was closed out quickly and we would use them again on the next phase."}];
+    var reviews = [];
     var STAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>';
     var LOGOS = {
       s: "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/></svg>",
@@ -1406,6 +1390,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
     };
     var FOOT = { g: "Review left on Google", f: "Recommended on Facebook" };
     var track = document.getElementById("revTrack"), dotsWrap = document.getElementById("revDots");
+    if (!track) return;
     function esc(s){ return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
     reviews.forEach(function(r){
       var cell = document.createElement("div");
