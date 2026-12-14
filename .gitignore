@@ -9,6 +9,7 @@
 !media/
 !media/*.mp4
 !og-genesis-home.jpg
+!og-genesis-uk.jpg
 # The full build-out: the generated site only (generate.js writes it). Never content/, _source/, *.md or the scripts.
 !_site/
 !_site/**
