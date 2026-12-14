@@ -150,6 +150,7 @@ if(document.querySelector("#quoteForm")){
       setTimeout(function(){ bad.style.borderColor = ""; }, 2200);
       return;
     }
+    if (window.genLead && !v("botcheck")) window.genLead({ type: "Quote form", name: v("name"), phone: v("phone"), service: v("service"), details: v("detail"), source: "quote form" });
     var lines = ["Hi Callum, I found you on your website and would like a quote.", "", "Name: " + v("name"), "Phone: " + v("phone")];
     if (v("service")) lines.push("Service: " + v("service"));
     if (v("detail")) lines.push("Details: " + v("detail"));
